@@ -1,4 +1,4 @@
-Welcome to the Apache-Flink-Docs-ZH-translation wiki!
+翻译认领页面，请自行在下面填写认领翻译，或校对的章节即可。
 
 
 (一)
