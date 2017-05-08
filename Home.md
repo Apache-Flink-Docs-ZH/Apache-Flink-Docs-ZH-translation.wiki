@@ -6,16 +6,17 @@
 |章节    | 翻译 | 校对
 |----------|----------| ----------
 |（示例）[Introduction to Flink](http://flink.apache.org/introduction.html)| [Hello@GitHub]()，正在翻译 | [World@GitHub]()，待校对
-|[Introduction to Flink](http://flink.apache.org/introduction.html)| 待认领 | 待校对 |
+|[Introduction to Flink](http://flink.apache.org/introduction.html)| ivansong 翻译完成 | 已校对 |
 |[Flink Use Cases](http://flink.apache.org/usecases.html)| 待认领 | 待校对 |
 |[Ecosystem](http://flink.apache.org/ecosystem.html)| 待认领 | 待校对 |
-|[Apache Flink Documentation](https://ci.apache.org/projects/flink/flink-docs-release-1.2/)| 待认领 | 待校对 |
+|[Apache Flink Documentation](https://ci.apache.org/projects/flink/flink-docs-release-1.2/)| ivansong，翻译完成 | 已校对 |
 |[Concepts: Dataflow Programming Model](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/programming-model.html)| 待认领 | 待校对 |
 |[Concepts: Distributed Runtime Environment](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/runtime.html)| 待认领 | 待校对 |
-|[Quickstart](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/setup_quickstart.html)| 待认领 | 待校对 |
+|[Quickstart](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/setup_quickstart.html)| 清英，翻译完成 | 已校对 |
 |[Examples: Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/examples/index.html)| 待认领 | 待校对 |
 |[ Examples: Monitoring the Wikipedia Edit Stream](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/run_example_quickstart.html)| 待认领 | 待校对 |
-|[Examples: Batch Examples](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/examples.html)| 待认领 | 待校对 |
+|[Examples: Batch Examples](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/examples.html)| Astron
+翻译完成 | 已审核 |
 
 （二）Project Setup
 
@@ -37,7 +38,7 @@
 |[Application Development: Basic API Concepts (Overview)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/api_concepts.html)| 待认领 | 待校对 |
 |[ Application Development: Basic API Concepts (Scala API Extensions)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_api_extensions.html)| 待认领 | 待校对 |
 |[ Application Development: Basic API Concepts (Java 8)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/java8.html)| 待认领 | 待校对 |
-|[Application Development Streaming (DataStream API)](http://flink.apache.org/introduction.html)| 待认领 | 待校对 |
+|[Application Development Streaming (DataStream API)]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Overview]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Windows]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Overview]()| 待认领 | 待校对 |
@@ -64,7 +65,7 @@
 |[Application Development：Batch (DataSet API)——Iterations]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Zipping Elements]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 待认领 | 待校对 |
-|[Application Development：Batch (DataSet API)——Python API]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
 |[Application Development：Batch (DataSet API)——Connectors]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Local Execution]()| 待认领 | 待校对 |
