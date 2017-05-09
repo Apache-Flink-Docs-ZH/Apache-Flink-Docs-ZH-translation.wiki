@@ -145,4 +145,4 @@
 |----------|----------| ----------
 [Internals：Component Stack]()| 默岭正在翻译 | 待校对 |
 [Internals：Fault Tolerance for Data Streaming]()| 默岭正在翻译 | 待校对 |
-[Internals：Jobs and Scheduling]()| 待认领 | 待校对 |
+[Internals：Jobs and Scheduling]()| nicholas正在翻译 | 待校对 |
