@@ -11,7 +11,7 @@
 |[Ecosystem](http://flink.apache.org/ecosystem.html)| 待认领 | 待校对 |
 |[Apache Flink Documentation](https://ci.apache.org/projects/flink/flink-docs-release-1.2/)| ivansong，翻译完成 | 已校对 |
 |[Concepts: Dataflow Programming Model](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/programming-model.html)| Wennn@GitHub，正在翻译 | 待校对 |
-|[Concepts: Distributed Runtime Environment](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/runtime.html)| 待认领 | 待校对 |
+|[Concepts: Distributed Runtime Environment](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/runtime.html)| fly0yme@GitHub 正在翻译 | 待校对 |
 |[Quickstart](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/setup_quickstart.html)| 清英，翻译完成 | 已校对 |
 |[Examples: Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/examples/index.html)| artJava@GitHub，正在翻译 | 待校对 |
 |[ Examples: Monitoring the Wikipedia Edit Stream](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/run_example_quickstart.html)| 待认领 | 待校对 |
@@ -80,7 +80,7 @@
 |[Application Development：Libraries——Table and SQL]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Event Processing (CEP)]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Storm Compatibility]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Overview]()| 擦蝌蚪,正在翻译 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Overview]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph API]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Iterative Graph Processing]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Library Methods]()| 待认领 | 待校对 |
