@@ -107,9 +107,11 @@
 
 |章节    | 翻译 | 校对
 |----------|----------| ----------
-[Deployment &rations：Configuration]()| [Smark](https://github.com/smarkm)正在翻译 | 待校对 |
-[Deployment & Operations：CLI]()| [Smark](https://github.com/smarkm)正在翻译 | 待校对 |
-[Deployment & Operations：Clusters & Deployment-Standalone Cluster]()| [Smark](https://github.com/smarkm)正在翻译 | 待校对 |
+[Deployment &rations：Configuration]()| [Smark](https://github.com/smarkm)
+(smark@freecoop.net)，正在翻译 | 待校对 |
+[Deployment & Operations：CLI]()| [Smark](https://github.com/smarkm)
+(smark@freecoop.net)，正在翻译 | 待校对 |
+[Deployment & Operations：Clusters & Deployment-Standalone Cluster]()| [Smark](https://github.com/smarkm)(smark@freecoop.net)，正在翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-YARN]()| 515816792 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Mesos]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-AWS]()| 待认领 | 待校对 |
