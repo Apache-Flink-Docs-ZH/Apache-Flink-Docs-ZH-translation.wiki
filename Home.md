@@ -14,7 +14,7 @@
 |[Concepts: Distributed Runtime Environment](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/runtime.html)| fly0yme@GitHub 正在翻译 | 待校对 |
 |[Quickstart](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/setup_quickstart.html)| 清英，翻译完成 | 已校对 |
 |[Examples: Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/examples/index.html)| artJava@GitHub，正在翻译 | 待校对 |
-|[ Examples: Monitoring the Wikipedia Edit Stream](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/run_example_quickstart.html)| fly0yme@GitHub 正在翻译 | 待校对 |
+|[ Examples: Monitoring the Wikipedia Edit Stream](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/run_example_quickstart.html)| 待认领 | 待校对 |
 |[Examples: Batch Examples](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/examples.html)| Astron
 翻译完成 | 已审核 |
 
@@ -27,7 +27,7 @@
 |[Project Setup: Linking with Flink](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/linking_with_flink.html)| [hwsdien@GitHub](https://github.com/hwsdien)，正在翻译 | 待校对 |
 |[Project Setup: IDE Setup](https://ci.apache.org/projects/flink/flink-docs-release-1.2/internals/ide_setup.html)| 861724927 | 待校对 |
 |[Project Setup: Scala REPL](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_shell.html)| 397090770 | 待校对 |
-|[Project Setup: Linking with modules not contained in the binary distribution](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/linking.html)| 待认领 | 待校对 |
+|[Project Setup: Linking with modules not contained in the binary distribution](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/linking.html)| [falcon_dt@yeah.net](https://github.com/stubird)正在翻译 | 待校对 |
 |[Project Setup: Running Flink on Windows](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/flink_on_windows.html)| lkgGithub正在翻译 | 待校对 |
 |[Project Setup: Building Flink from Source](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/building.html)| 待认领 | 待校对 |
 
@@ -61,8 +61,8 @@
 |[Application Development：Streaming (DataStream API)：Async I/O]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Queryable State]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Overview]()| 待认领 | 待校对 |
-|[Application Development：Batch (DataSet API)——Transformations]()| fly0yme@GitHub 正在翻译 | 待校对 |
-|[Application Development：Batch (DataSet API)——Iterations]()| fly0yme@GitHub 正在翻译 | 待校对 |
+|[Application Development：Batch (DataSet API)——Transformations]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Iterations]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Zipping Elements]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
