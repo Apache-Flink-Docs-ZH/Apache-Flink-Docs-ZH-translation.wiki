@@ -23,7 +23,7 @@
 |章节    | 翻译 | 校对
 |----------|----------| ----------
 |[Project Setup: Sample Project using the Java API](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/java_api_quickstart.html)| 待认领 | 待校对 |
-|[Project Setup: Sample Project using the Scala API](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/scala_api_quickstart.html)| 待认领 | 待校对 |
+|[Project Setup: Sample Project using the Scala API](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/scala_api_quickstart.html)| 515816792 | 待校对 |
 |[Project Setup: Linking with Flink](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/linking_with_flink.html)| 待认领 | 待校对 |
 |[Project Setup: IDE Setup](https://ci.apache.org/projects/flink/flink-docs-release-1.2/internals/ide_setup.html)| 待认领 | 待校对 |
 |[Project Setup: Scala REPL](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_shell.html)| 待认领 | 待校对 |
@@ -52,7 +52,7 @@
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch 2.x]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Rolling File Sink]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-RabbitMQ]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-RabbitMQ]()| 515816792 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-NiFi]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Twitter]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Process Function]()| 待认领 | 待校对 |
@@ -110,7 +110,7 @@
 [Deployment & Operations：Configuration]()| 待认领 | 待校对 |
 [Deployment & Operations：CLI]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Standalone Cluster]()| 待认领 | 待校对 |
-[Deployment & Operations：Clusters & Deployment-YARN]()| 待认领 | 待校对 |
+[Deployment & Operations：Clusters & Deployment-YARN]()| 515816792 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Mesos]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-AWS]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Google Compute Engine]()| 待认领 | 待校对 |
