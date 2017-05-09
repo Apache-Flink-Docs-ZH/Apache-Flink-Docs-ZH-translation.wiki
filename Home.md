@@ -87,7 +87,7 @@
 |[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 正在翻译 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Quickstart]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Quickstart]()| Mr.Q ，正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Cross Validation]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Distance Metrics]()| 待认领 | 待校对 |
