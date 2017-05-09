@@ -56,7 +56,7 @@
 |[Application Development：Streaming (DataStream API)：Connectors-NiFi]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Twitter]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Process Function]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Working with State]()| [lvxiaoye@GitHub](https://github.com/lvxiaoye)，正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Working with State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/state.html)| [lvxiaoye@GitHub](https://github.com/lvxiaoye)，正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Checkpointing]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Async I/O]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Queryable State]()| 待认领 | 待校对 |
