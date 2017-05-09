@@ -38,9 +38,9 @@
 |[Application Development: Basic API Concepts (Overview)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/api_concepts.html)| Ja5son，正在翻译 | 待校对 |
 |[ Application Development: Basic API Concepts (Scala API Extensions)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_api_extensions.html)| 待认领 | 待校对 |
 |[ Application Development: Basic API Concepts (Java 8)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/java8.html)| 待认领 | 待校对 |
-|[Application Development Streaming (DataStream API)]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Overview]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Windows]()| 待认领 | 待校对 |
+|[Application Development Streaming (DataStream API)]()| 迟南 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Overview]()| 迟南 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Windows]()| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Overview]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters]()| 待认领 | 待校对 |
