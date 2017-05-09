@@ -41,7 +41,7 @@
 |[Application Development Streaming (DataStream API)]()| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Overview]()| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Windows]()| 迟南 正在翻译 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Event Time——Overview]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Event Time——Overview]()| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Overview]()| 待认领 | 待校对 |
