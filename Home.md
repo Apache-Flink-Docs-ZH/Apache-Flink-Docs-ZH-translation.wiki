@@ -39,8 +39,8 @@
 |[ Application Development: Basic API Concepts (Scala API Extensions)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_api_extensions.html)| 待认领 | 待校对 |
 |[ Application Development: Basic API Concepts (Java 8)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/java8.html)| 待认领 | 待校对 |
 |[Application Development Streaming (DataStream API)]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Overview]()| 迟南 正在翻译 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Windows]()| 迟南 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Windows](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/windows.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Overview]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters]()| 待认领 | 待校对 |
@@ -57,8 +57,8 @@
 |[Application Development：Streaming (DataStream API)：Connectors-Twitter]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Process Function]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Working with State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/state.html)| [lvxiaoye@GitHub](https://github.com/lvxiaoye)，正在翻译 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Checkpointing]()| 迟南 正在翻译 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Async I/O]()| 迟南 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Checkpointing](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/checkpointing.html)| 迟南 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Async I/O](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/asyncio.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Queryable State]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Overview]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Transformations]()| 待认领 | 待校对 |
