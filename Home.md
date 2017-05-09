@@ -97,7 +97,7 @@
 |[Application Development：Libraries——Machine Learning——Optimization]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Pipelines]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Polynomial Features]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——ALS]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——ALS]()| 515816792 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Standard Scaler]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——SVM using CoCoA]()| 待认领 | 待校对 |
 |[Application Development：Best Practices]()| 待认领 | 待校对 |
