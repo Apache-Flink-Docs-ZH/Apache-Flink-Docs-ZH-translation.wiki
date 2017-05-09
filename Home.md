@@ -46,11 +46,11 @@
 |[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Overview]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Fault Tolerance Guarantees]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Kafka]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Kafka]()| 397090770| 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Cassandra]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kinesis]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch 2.x]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 397090770 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch 2.x]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Rolling File Sink]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-RabbitMQ]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-NiFi]()| 待认领 | 待校对 |
