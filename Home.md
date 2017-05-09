@@ -80,7 +80,7 @@
 |[Application Development：Libraries——Table and SQL]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Event Processing (CEP)]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Storm Compatibility]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Overview]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Overview]()| 擦蝌蚪,正在翻译 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph API]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Iterative Graph Processing]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Library Methods]()| 待认领 | 待校对 |
