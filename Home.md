@@ -60,14 +60,14 @@
 |[Application Development：Streaming (DataStream API)：Checkpointing](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/checkpointing.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Async I/O](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/asyncio.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Queryable State]()| 待认领 | 待校对 |
-|[Application Development：Batch (DataSet API)——Overview]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Overview]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Transformations]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Iterations]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Zipping Elements]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
 |[Application Development：Batch (DataSet API)——Connectors]()| 待认领 | 待校对 |
-|[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Local Execution]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Cluster Execution]()| 待认领 | 待校对 |
 |[Application Development：Data Types & Serialization——Overview]()| 待认领 | 待校对 |
@@ -86,7 +86,7 @@
 |[Application Development：Libraries——Graphs: Gelly——Library Methods]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Overview]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Quickstart]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Cross Validation]()| 待认领 | 待校对 |
