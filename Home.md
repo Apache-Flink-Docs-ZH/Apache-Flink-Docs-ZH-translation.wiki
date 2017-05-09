@@ -92,14 +92,14 @@
 |[Application Development：Libraries——Machine Learning——Cross Validation]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Distance Metrics]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——k-Nearest Neighbors Join]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——MinMax Scaler]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——MinMax Scaler]()| lsvih@GitHub | 待校对 |
 |[Application Development：Libraries——Machine Learning——How to Contribute]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Optimization]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Pipelines]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Polynomial Features]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——ALS]()| 515816792 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Standard Scaler]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——SVM using CoCoA]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——SVM using CoCoA]()| lsvih@GitHub | 待校对 |
 |[Application Development：Best Practices]()| 待认领 | 待校对 |
 [Application Development：API Migration Guides]()| 待认领 | 待校对 |
 
