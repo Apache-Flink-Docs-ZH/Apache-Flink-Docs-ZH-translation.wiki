@@ -41,11 +41,11 @@
 |[Application Development Streaming (DataStream API)]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Windows](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/windows.html)| 迟南 正在翻译 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Event Time——Overview]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Overview]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Fault Tolerance Guarantees]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Event Time——Overview]()| 火星(xushengchao@gmail.com) 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks]()| 火星(xushengchao@gmail.com) 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters]()| 火星(xushengchao@gmail.com) 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Overview]()| 火星(xushengchao@gmail.com) 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Fault Tolerance Guarantees]()| 火星(xushengchao@gmail.com) 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kafka]()| 397090770| 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Cassandra]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kinesis]()| 待认领 | 待校对 |
