@@ -14,7 +14,7 @@
 |[Concepts: Distributed Runtime Environment](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/runtime.html)| fly0yme@GitHub 正在翻译 | 待校对 |
 |[Quickstart](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/setup_quickstart.html)| 清英，翻译完成 | 已校对 |
 |[Examples: Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/examples/index.html)| artJava@GitHub，正在翻译 | 待校对 |
-|[ Examples: Monitoring the Wikipedia Edit Stream](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/run_example_quickstart.html)| 待认领 | 待校对 |
+|[ Examples: Monitoring the Wikipedia Edit Stream](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/run_example_quickstart.html)| fly0yme@GitHub 正在翻译 | 待校对 |
 |[Examples: Batch Examples](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/examples.html)| Astron
 翻译完成 | 已审核 |
 
