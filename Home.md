@@ -61,8 +61,8 @@
 |[Application Development：Streaming (DataStream API)：Async I/O]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Queryable State]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Overview]()| 待认领 | 待校对 |
-|[Application Development：Batch (DataSet API)——Transformations]()| 待认领 | 待校对 |
-|[Application Development：Batch (DataSet API)——Iterations]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Transformations]()| fly0yme@GitHub 正在翻译 | 待校对 |
+|[Application Development：Batch (DataSet API)——Iterations]()| fly0yme@GitHub 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Zipping Elements]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
