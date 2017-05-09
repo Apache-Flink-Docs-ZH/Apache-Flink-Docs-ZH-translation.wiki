@@ -7,7 +7,7 @@
 |----------|----------| ----------
 |（示例）[Introduction to Flink](http://flink.apache.org/introduction.html)| [Hello@GitHub]()，正在翻译 | [World@GitHub]()，待校对
 |[Introduction to Flink](http://flink.apache.org/introduction.html)| ivansong 翻译完成 | 已校对 |
-|[Flink Use Cases](http://flink.apache.org/usecases.html)| 待认领 | 待校对 |
+|[Flink Use Cases](http://flink.apache.org/usecases.html)| felixcyj 正在翻译 | 待校对 |
 |[Ecosystem](http://flink.apache.org/ecosystem.html)| 待认领 | 待校对 |
 |[Apache Flink Documentation](https://ci.apache.org/projects/flink/flink-docs-release-1.2/)| ivansong，翻译完成 | 已校对 |
 |[Concepts: Dataflow Programming Model](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/programming-model.html)| 待认领 | 待校对 |
