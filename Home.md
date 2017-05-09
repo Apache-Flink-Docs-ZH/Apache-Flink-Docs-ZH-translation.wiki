@@ -55,7 +55,7 @@
 |[Application Development：Streaming (DataStream API)：Connectors-RabbitMQ]()| 515816792 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-NiFi]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Twitter]()| 待认领 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Process Function]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Process Function]()| [zjuwangg@GitHub]()认领，待翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Working with State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/state.html)| [lvxiaoye@GitHub](https://github.com/lvxiaoye)，正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Checkpointing](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/checkpointing.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Async I/O](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/asyncio.html)| 迟南 正在翻译 | 待校对 |
