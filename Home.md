@@ -62,7 +62,7 @@
 |[Application Development：Streaming (DataStream API)：Queryable State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/queryable_state.html)| 景 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Overview]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Transformations]()| BruceQi | 待校对 |
-|[Application Development：Batch (DataSet API)——Iterations]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Iterations]()| Sweeterswift| 待校对 |
 |[Application Development：Batch (DataSet API)——Zipping Elements]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
