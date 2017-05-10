@@ -66,7 +66,7 @@
 |[Application Development：Batch (DataSet API)——Zipping Elements]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
-|[Application Development：Batch (DataSet API)——Connectors]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Connectors]()| r.kelly正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Local Execution]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Cluster Execution]()| 待认领 | 待校对 |
