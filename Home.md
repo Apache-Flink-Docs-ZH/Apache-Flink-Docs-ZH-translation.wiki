@@ -45,10 +45,10 @@
 |[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_timestamps_watermarks.html)| gaving2016 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_timestamp_extractors.html)| [HuangZhenyang@GitHub](https://github.com/HuangZhenyang),2497532415 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/index.html)| [Xiangyun Guo@GitHub](https://github.com/gxynikita) | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Fault Tolerance Guarantees](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/guarantees.html)| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Fault Tolerance Guarantees](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/guarantees.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kafka]()| 397090770| 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Cassandra]()|  | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Kinesis]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Kinesis](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/kinesis.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch 2.x]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Rolling File Sink]()| 待认领 | 待校对 |
@@ -63,7 +63,7 @@
 |[Application Development：Batch (DataSet API)——Overview]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Transformations]()| BruceQi | 待校对 |
 |[Application Development：Batch (DataSet API)——Iterations]()| Sweeterswift| 待校对 |
-|[Application Development：Batch (DataSet API)——Zipping Elements]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Zipping Elements](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/zip_elements_guide.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
 |[Application Development：Batch (DataSet API)——Connectors]()| r.kelly正在翻译 | 待校对 |
