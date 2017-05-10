@@ -115,7 +115,7 @@
 [Deployment & Operations：Clusters & Deployment-AWS]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Google Compute Engine]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-MapR]()| 待认领 | 待校对 |
-[Deployment & Operations：High Availability (HA)]()| 待认领 | 待校对 |
+[Deployment & Operations：High Availability (HA)]()| [lviiii](https://github.com/lviiii),正在翻译 | 待校对 |
 [Deployment & Operations：Checkpoints]()| 待认领 | 待校对 |
 [Deployment & Operations：Savepoints]()| 待认领 | 待校对 |
 [Deployment & Operations：SSL Setup]()| 待认领 | 待校对 |
