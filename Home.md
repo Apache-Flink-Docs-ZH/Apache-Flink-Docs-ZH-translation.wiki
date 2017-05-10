@@ -88,18 +88,18 @@
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Quickstart]()| Mr.Q ，正在翻译 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| [lsvih]() 正在进行 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Cross Validation]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Distance Metrics]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——k-Nearest Neighbors Join]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——MinMax Scaler]()| [lsvih] 翻译完成 | 待校对 |
+|[Application Development：Libraries——Machine Learning——MinMax Scaler]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——How to Contribute]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Optimization]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Pipelines]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Polynomial Features]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——ALS]()| 515816792 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Standard Scaler]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——SVM using CoCoA]()| [lsvih] 翻译完成 | 待校对 |
+|[Application Development：Libraries——Machine Learning——SVM using CoCoA]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Best Practices]()| forcoder@GitHub | 待校对 |
 [Application Development：API Migration Guides]()| 待认领 | 待校对 |
 
