@@ -74,8 +74,8 @@
 |[Application Development：Data Types & Serialization——Custom Serializers]()| 待认领 | 待校对 |
 |[Application Development：Managing Execution——Execution Configuration]()| 待认领 | 待校对 |
 |[Application Development：Managing Execution——Program Packaging]()| 待认领 | 待校对 |
-|[Application Development：Managing Execution——Parallel Execution]()| 待认领 | 待校对 |
-|[Application Development：Managing Execution——Execution Plans]()| 待认领 | 待校对 |
+|[Application Development：Managing Execution——Parallel Execution]()| siyu_828正在翻译 | 待校对 |
+|[Application Development：Managing Execution——Execution Plans]()| siyu_828正在翻译  | 待校对 |
 |[Application Development：Managing Execution——Restart Strategies]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Table and SQL]()| superxiaojie 正在翻译 | 待校对 |
 |[Application Development：Libraries——Event Processing (CEP)]()| zhangkuantian@github 正在翻译 | 待校对 |
