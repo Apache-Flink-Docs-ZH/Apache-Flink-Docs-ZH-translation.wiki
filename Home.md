@@ -47,7 +47,7 @@
 |[Application Development：Streaming (DataStream API)：Connectors-Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/index.html)| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Fault Tolerance Guarantees](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/guarantees.html)| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kafka]()| 397090770| 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Cassandra]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Cassandra]()| [gxynikita@GitHub](https://github.com/gxynikita) | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kinesis]()| 待认领 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch 2.x]()| 397090770 | 待校对 |
