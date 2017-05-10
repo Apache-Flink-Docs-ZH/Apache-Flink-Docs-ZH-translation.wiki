@@ -78,7 +78,7 @@
 |[Application Development：Managing Execution——Execution Plans]()| 待认领 | 待校对 |
 |[Application Development：Managing Execution——Restart Strategies]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Table and SQL]()| superxiaojie 正在翻译 | 待校对 |
-|[Application Development：Libraries——Event Processing (CEP)]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Event Processing (CEP)]()| zhangkuantian@github 正在翻译 | 待校对 |
 |[Application Development：Libraries——Storm Compatibility]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Overview]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph API]()| 待认领 | 待校对 |
