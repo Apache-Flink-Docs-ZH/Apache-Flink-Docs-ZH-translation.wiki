@@ -133,7 +133,7 @@
 [Debugging & Monitoring：Logging]()| 待认领 | 待校对 |
 [Debugging & Monitoring：Monitoring Checkpointing]()| 待认领 | 待校对 |
 [Debugging & Monitoring：Monitoring Back Pressure]()| 待认领 | 待校对 |
-[Debugging & Monitoring：Monitoring REST API]()| jlon(默)正在翻译 | 待校对 |
+[Debugging & Monitoring：Monitoring REST API]()| jlon@Github(默)正在翻译 | 待校对 |
 [Debugging & Monitoring：Debugging and Tuning Checkpoints and Large State]()| 待认领 | 待校对 |
 [Debugging & Monitoring：Debugging Windows & Event Time]()| 待认领 | 待校对 |
 [Debugging & Monitoring：Debugging Classloading]()| 待认领 | 待校对 |
