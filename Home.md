@@ -70,7 +70,7 @@
 |[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Local Execution]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Cluster Execution]()| 待认领 | 待校对 |
-|[Application Development：Data Types & Serialization——Overview]()| 待认领 | 待校对 |
+|[Application Development：Data Types & Serialization——Overview]()| [twentytwo11@GitHub](https://github.com/twentytwo11)，正在翻译 | 待校对 |
 |[Application Development：Data Types & Serialization——Custom Serializers]()| 待认领 | 待校对 |
 |[Application Development：Managing Execution——Execution Configuration]()| 待认领 | 待校对 |
 |[Application Development：Managing Execution——Program Packaging]()| 待认领 | 待校对 |
