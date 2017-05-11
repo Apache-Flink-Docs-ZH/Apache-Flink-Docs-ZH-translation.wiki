@@ -101,7 +101,7 @@
 |[Application Development：Libraries——Machine Learning——Standard Scaler]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——SVM using CoCoA]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Best Practices]()| forcoder@GitHub | 待校对 |
-[Application Development：API Migration Guides]()| 待认领 | 待校对 |
+[Application Development：API Migration Guides]()| 526270285@qq.com | 待校对 |
 
 （三） Deployment & Operations
 
