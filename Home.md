@@ -80,8 +80,8 @@
 |[Application Development：Libraries——Table and SQL]()| superxiaojie 正在翻译 | 待校对 |
 |[Application Development：Libraries——Event Processing (CEP)]()| zhangkuantian@github 正在翻译 | 待校对 |
 |[Application Development：Libraries——Storm Compatibility]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Overview]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Graph API]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Overview]()| [yuantops](https://github.com/yuantops)正在翻译 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Graph API]()| [yuantops](https://github.com/yuantops)正在翻译 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Iterative Graph Processing]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Library Methods]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()| 待认领 | 待校对 |
