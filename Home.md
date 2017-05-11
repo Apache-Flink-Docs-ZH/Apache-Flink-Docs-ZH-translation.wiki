@@ -90,7 +90,7 @@
 |[Application Development：Libraries——Machine Learning——Quickstart]()| Mr.Q ，正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Cross Validation]()| [lsvih]() 正在翻译 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Distance Metrics]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Distance Metrics]()| Vins正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——k-Nearest Neighbors Join]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——MinMax Scaler]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——How to Contribute]()| 待认领 | 待校对 |
