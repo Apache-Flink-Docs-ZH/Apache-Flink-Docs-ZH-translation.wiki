@@ -69,7 +69,7 @@
 |[Application Development：Batch (DataSet API)——Connectors]()| r.kelly正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Local Execution]()| MarcoLi666@GitHub 正在翻译 | 待校对 |
-|[Application Development：Batch (DataSet API)——Cluster Execution]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Cluster Execution]()| 云端漫步者 正在翻译 | 待校对 |
 |[Application Development：Data Types & Serialization——Overview]()| [twentytwo11@GitHub](https://github.com/twentytwo11)，正在翻译 | 待校对 |
 |[Application Development：Data Types & Serialization——Custom Serializers]()| 待认领 | 待校对 |
 |[Application Development：Managing Execution——Execution Configuration]()| 待认领 | 待校对 |
@@ -112,7 +112,7 @@
 [Deployment & Operations：Clusters & Deployment-Standalone Cluster]()| [Smark](https://github.com/smarkm)(smark@freecoop.net)，正在翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-YARN]()| 515816792 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Mesos]()| 待认领 | 待校对 |
-[Deployment & Operations：Clusters & Deployment-AWS]()| 待认领 | 待校对 |
+[Deployment & Operations：Clusters & Deployment-AWS]()| 云端漫步者 正在翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Google Compute Engine]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-MapR]()| 待认领 | 待校对 |
 [Deployment & Operations：High Availability (HA)]()| [lviiii](https://github.com/lviiii),正在翻译 | 待校对 |
