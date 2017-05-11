@@ -64,7 +64,7 @@
 |[Application Development：Batch (DataSet API)——Transformations]()| BruceQi | 待校对 |
 |[Application Development：Batch (DataSet API)——Iterations]()| Sweeterswift| 待校对 |
 |[Application Development：Batch (DataSet API)——Zipping Elements](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/zip_elements_guide.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
-|[Application Development：Batch (DataSet API)——Fault Tolerance]()| 待认领 | 待校对 |
+|[Application Development：Batch (DataSet API)——Fault Tolerance]()| 冶善 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
 |[Application Development：Batch (DataSet API)——Connectors]()| r.kelly正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| wayblink@github 正在翻译 | 待校对 |
