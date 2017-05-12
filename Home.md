@@ -82,9 +82,10 @@
 |[Application Development：Libraries——Storm Compatibility]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Overview]()| [yuantops](https://github.com/yuantops)正在翻译 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph API]()| [yuantops](https://github.com/yuantops)正在翻译 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Iterative Graph Processing]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Iterative Graph Processing]()| [FlorianFan](https://github.com/fanzhidongyzby)正在翻译 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Library Methods]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Graph Generators]()| [FlorianFan](https://github.com/fanzhidongyzby)正在翻译 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Quickstart]()| Mr.Q ，正在翻译 | 待校对 |
