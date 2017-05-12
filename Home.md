@@ -89,7 +89,7 @@
 |[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Quickstart]()| Mr.Q ，正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| [lsvih]() 完成 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Cross Validation]()| [lsvih]() 正在翻译 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Cross Validation]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Distance Metrics]()| Vinsyuan7788翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——k-Nearest Neighbors Join]()| Vinsyuan7788翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——MinMax Scaler]()| [lsvih]() 完成 | 待校对 |
