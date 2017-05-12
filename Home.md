@@ -93,9 +93,9 @@
 |[Application Development：Libraries——Machine Learning——Distance Metrics]()| Vinsyuan7788翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——k-Nearest Neighbors Join]()| Vinsyuan7788翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——MinMax Scaler]()| [lsvih]() 完成 | 待校对 |
-|[Application Development：Libraries——Machine Learning——How to Contribute]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Optimization]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Pipelines]()| Vinsyuan7788正在翻译 | 待校对 |
+|[Application Development：Libraries——Machine Learning——How to Contribute]()| Vinsyuan7788已认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Optimization]()| Vinsyuan7788已认领认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Pipelines]()| Vinsyuan7788翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Polynomial Features]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——ALS]()| 515816792 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Standard Scaler]()| 待认领 | 待校对 |
