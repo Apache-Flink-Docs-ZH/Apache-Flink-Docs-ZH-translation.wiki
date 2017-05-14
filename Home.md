@@ -67,7 +67,7 @@
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 冶善 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
 |[Application Development：Batch (DataSet API)——Connectors]()| 待认领 | 待校对 |
-|[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| wayblink@github 正在翻译 | 待校对 |
+|[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| wayblink@github 完成翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Local Execution]()| MarcoLi666@GitHub 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Cluster Execution]()| 云端漫步者 正在翻译 | 待校对 |
 |[Application Development：Data Types & Serialization——Overview]()| [twentytwo11@GitHub](https://github.com/twentytwo11)，正在翻译 | 待校对 |
@@ -87,7 +87,7 @@
 |[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Generators]()| [FlorianFan](https://github.com/fanzhidongyzby)正在翻译 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 正在翻译 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 完成翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Quickstart]()| Mr.Q ，翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Cross Validation]()| [lsvih]() 完成 | 待校对 |
