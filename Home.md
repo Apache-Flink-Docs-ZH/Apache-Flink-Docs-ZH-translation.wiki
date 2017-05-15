@@ -39,7 +39,7 @@
 |[ Application Development: Basic API Concepts (Scala API Extensions)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_api_extensions.html)| gaving2016 翻译完成 | 待校对 |
 |[ Application Development: Basic API Concepts (Java 8)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/java8.html)| 墨简(leonxpray@gmail.com) 正在翻译 | 待校对 |
 |[Application Development Streaming (DataStream API)]()| depjoy认领 |   |
-|[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 正在翻译 | Vinsyuan7788 准备校对 |
 |[Application Development：Streaming (DataStream API)：Windows](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/windows.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_time.html)| coder-zjh(coder_zjh@163.com) 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_timestamps_watermarks.html)| [lviiii](https://github.com/lviiii)正在翻译 | 待校对 |
@@ -61,7 +61,7 @@
 |[Application Development：Streaming (DataStream API)：Async I/O](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/asyncio.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Queryable State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/queryable_state.html)| 景 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Overview]()| wayblink@github 正在翻译 | 待校对 |
-|[Application Development：Batch (DataSet API)——Transformations]()| BruceQi | 待校对 |
+|[Application Development：Batch (DataSet API)——Transformations]()| BruceQi | Vinsyuan7788准备校对 |
 |[Application Development：Batch (DataSet API)——Iterations]()| Sweeterswift| 待校对 |
 |[Application Development：Batch (DataSet API)——Zipping Elements](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/zip_elements_guide.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Fault Tolerance]()| 冶善 正在翻译 | 待校对 |
@@ -94,7 +94,7 @@
 |[Application Development：Libraries——Machine Learning——Distance Metrics]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——k-Nearest Neighbors Join]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——MinMax Scaler]()| [lsvih]() 完成 | 待校对 |
-|[Application Development：Libraries——Machine Learning——How to Contribute]()| Vinsyuan7788 正在翻译 | 待校对 |
+|[Application Development：Libraries——Machine Learning——How to Contribute]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Optimization]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Pipelines]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Polynomial Features]()| 待认领 | 待校对 |
