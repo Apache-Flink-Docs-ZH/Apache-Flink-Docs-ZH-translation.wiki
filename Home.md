@@ -51,9 +51,9 @@
 |[Application Development：Streaming (DataStream API)：Connectors-Kinesis](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/kinesis.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch 2.x]()| 397090770 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Rolling File Sink]()| Jay357089正在翻译 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Rolling File Sink]()| Jay357089完成翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-RabbitMQ]()| 515816792 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-NiFi]()| 待认领 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-NiFi]()| Jay357089正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Twitter]()| Steven.wu 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Process Function]()| [zjuwangg@GitHub]()翻译完成 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Working with State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/state.html)| [lvxiaoye@GitHub](https://github.com/lvxiaoye)，正在翻译 | 待校对 |
