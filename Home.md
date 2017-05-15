@@ -60,7 +60,7 @@
 |[Application Development：Streaming (DataStream API)：Checkpointing](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/checkpointing.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Async I/O](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/asyncio.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Queryable State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/queryable_state.html)| 景 正在翻译 | 待校对 |
-|[Application Development：Batch (DataSet API)——Overview]()| wayblink@github 正在翻译 | 待校对 |
+|[Application Development：Batch (DataSet API)——Overview]()| 待认领 | 待校对 |
 |[Application Development：Batch (DataSet API)——Transformations]()| BruceQi | Vinsyuan7788准备校对 |
 |[Application Development：Batch (DataSet API)——Iterations]()| Sweeterswift| 待校对 |
 |[Application Development：Batch (DataSet API)——Zipping Elements](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/zip_elements_guide.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
