@@ -88,7 +88,7 @@
 |[Application Development：Libraries——Graphs: Gelly——Graph Generators]()| [FlorianFan](https://github.com/fanzhidongyzby)翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 完成翻译 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Quickstart]()| Mr.Q ，翻译完成 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Quickstart]()| Cluluxiu ，翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Cross Validation]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Distance Metrics]()| Vinsyuan7788 翻译完成 | 待校对 |
