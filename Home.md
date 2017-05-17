@@ -52,7 +52,7 @@
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch 2.x]()| 397090770 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Rolling File Sink]()| Jay357089完成翻译 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-RabbitMQ]()| 515816792 | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-RabbitMQ]()| chlyzzo翻译完成 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-NiFi]()| Jay357089完成翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Twitter]()| Steven.wu 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Process Function]()| [zjuwangg@GitHub]()翻译完成 | 待校对 |
