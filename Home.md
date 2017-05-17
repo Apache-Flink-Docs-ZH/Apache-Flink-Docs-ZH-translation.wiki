@@ -111,7 +111,7 @@
 [Deployment & Operations：Configuration]()| [Smark](https://github.com/smarkm)(smark@freecoop.net)，正在翻译 | 待校对 |
 [Deployment & Operations：CLI]()| [Smark](https://github.com/smarkm)(smark@freecoop.net)，正在翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Standalone Cluster]()| [Smark](https://github.com/smarkm)(smark@freecoop.net)，正在翻译 | 待校对 |
-[Deployment & Operations：Clusters & Deployment-YARN]()| 515816792 | 待校对 |
+[Deployment & Operations：Clusters & Deployment-YARN]()| chlyzzo正翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Mesos]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-AWS]()| 云端漫步者 正在翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Google Compute Engine]()| 待认领 | 待校对 |
