@@ -117,7 +117,7 @@
 [Deployment & Operations：Clusters & Deployment-Mesos]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-AWS]()| 云端漫步者 正在翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Google Compute Engine]()| 待认领 | 待校对 |
-[Deployment & Operations：Clusters & Deployment-MapR]()| 待认领 | 待校对 |
+[Deployment & Operations：Clusters & Deployment-MapR]()| [Cheng Feng](https://github.com/chengat1314) 正翻译| 待校对 |
 [Deployment & Operations：High Availability (HA)]()| [lviiii](https://github.com/lviiii),正在翻译 | 待校对 |
 [Deployment & Operations：Checkpoints](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/checkpoints.html)| 袁昊程 正在翻译 | 待校对 |
 [Deployment & Operations：Savepoints]()| [klion26](https://github.com/klion26) 正在翻译 | 待校对 |
