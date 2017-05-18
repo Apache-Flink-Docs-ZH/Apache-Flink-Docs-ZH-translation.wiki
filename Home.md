@@ -123,7 +123,7 @@
 [Deployment & Operations：Savepoints]()| 待认领 | 待校对 |
 [Deployment & Operations：SSL Setup]()| 待认领 | 待校对 |
 [Deployment & Operations：Kerberos]()| 待认领 | 待校对 |
-[Deployment & Operations：State Backends]()| （https://github.com/lmalds), 正在翻译 | 待校对 |
+[Deployment & Operations：State Backends]()| （https://github.com/lmalds), 翻译完成 | 待校对 |
 [Deployment & Operations：Upgrading Applications and Flink Versions]()| 待认领 | 待校对 |
 [Deployment & Operations：Production Readiness Checklist]()| 待认领 | 待校对 |
 
