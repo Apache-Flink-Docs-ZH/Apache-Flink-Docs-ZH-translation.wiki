@@ -120,7 +120,7 @@
 [Deployment & Operations：Clusters & Deployment-MapR]()| 待认领 | 待校对 |
 [Deployment & Operations：High Availability (HA)]()| [lviiii](https://github.com/lviiii),正在翻译 | 待校对 |
 [Deployment & Operations：Checkpoints](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/checkpoints.html)| 袁昊程 正在翻译 | 待校对 |
-[Deployment & Operations：Savepoints]()| 待认领 | 待校对 |
+[Deployment & Operations：Savepoints]()| klion26 正在翻译 | 待校对 |
 [Deployment & Operations：SSL Setup]()| 待认领 | 待校对 |
 [Deployment & Operations：Kerberos]()| 待认领 | 待校对 |
 [Deployment & Operations：State Backends]()| （https://github.com/lmalds), 翻译完成 | 待校对 |
