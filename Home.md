@@ -86,7 +86,7 @@
 |[Application Development：Libraries——Graphs: Gelly——Graph API]()| [yuantops](https://github.com/yuantops)正在翻译 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Iterative Graph Processing]()| [FlorianFan](https://github.com/fanzhidongyzby)翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Library Methods]()| 待认领 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()|  Vinsyuan7788 已认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Generators]()| [FlorianFan](https://github.com/fanzhidongyzby)翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 完成翻译 | 待校对 |
@@ -99,7 +99,7 @@
 |[Application Development：Libraries——Machine Learning——How to Contribute]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Optimization]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Pipelines]()| Vinsyuan7788 翻译完成 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Polynomial Features]()| Vinsyuan7788已认领 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Polynomial Features]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——ALS]()| 515816792 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Standard Scaler]()| [lsvih]() 正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——SVM using CoCoA]()| [lsvih]() 完成 | 待校对 |
