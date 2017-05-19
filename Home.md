@@ -118,14 +118,14 @@
 [Deployment & Operations：Clusters & Deployment-AWS]()| 云端漫步者 正在翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Google Compute Engine]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-MapR]()| [Cheng Feng](https://github.com/chengat1314) 翻译完成| 待校对 |
-[Deployment & Operations：High Availability (HA)]()| [Cheng Feng](https://github.com/chengat1314) 正在翻译 | 待校对 |
+[Deployment & Operations：High Availability (HA)]()| [Cheng Feng](https://github.com/chengat1314) 翻译完成 | 待校对 |
 [Deployment & Operations：Checkpoints](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/checkpoints.html)| 袁昊程 正在翻译 | 待校对 |
 [Deployment & Operations：Savepoints]()| [klion26](https://github.com/klion26) 正在翻译 | 待校对 |
 [Deployment & Operations：SSL Setup]()| 待认领 | 待校对 |
 [Deployment & Operations：Kerberos]()| 待认领 | 待校对 |
 [Deployment & Operations：State Backends]()| （https://github.com/lmalds), 翻译完成 | 待校对 |
-[Deployment & Operations：Upgrading Applications and Flink Versions]()| 待认领 | 待校对 |
-[Deployment & Operations：Production Readiness Checklist]()| 待认领 | 待校对 |
+[Deployment & Operations：Upgrading Applications and Flink Versions]()| [Cheng Feng](https://github.com/chengat1314) 正在翻译 | 待校对 |
+[Deployment & Operations：Production Readiness Checklist]()| [Cheng Feng](https://github.com/chengat1314) 正在翻译 | 待校对 |
 
 
 （四）Debugging & Monitoring
