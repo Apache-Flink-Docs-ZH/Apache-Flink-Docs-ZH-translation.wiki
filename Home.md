@@ -78,7 +78,7 @@
 |[Application Development：Managing Execution——Program Packaging]()| 待认领 | 待校对 |
 |[Application Development：Managing Execution——Parallel Execution]()| siyu_828翻译完成 | 待校对 |
 |[Application Development：Managing Execution——Execution Plans]()| siyu_828翻译完成  | 待校对 |
-|[Application Development：Managing Execution——Restart Strategies]()| 待认领 | 待校对 |
+|[Application Development：Managing Execution——Restart Strategies]()| Vinsyuan7788已认领 | 待校对 |
 |[Application Development：Libraries——Table and SQL]()| superxiaojie 正在翻译 | 待校对 |
 |[Application Development：Libraries——Event Processing (CEP)]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Storm Compatibility]()| 待认领 | 待校对 |
