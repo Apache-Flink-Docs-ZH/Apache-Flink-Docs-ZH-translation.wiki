@@ -43,7 +43,7 @@
 |[Application Development Streaming (DataStream API)]()| 待认领 |  待校对 |
 |[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 正在翻译 | Vinsyuan7788 准备校对 |
 |[Application Development：Streaming (DataStream API)：Windows](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/windows.html)| 迟南 正在翻译 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Event Time——Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_time.html)| coder-zjh(coder_zjh@163.com) 正在翻译 | Vinsyuan7788准备校对 |
+|[Application Development：Streaming (DataStream API)：Event Time——Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_time.html)| coder-zjh(https://github.com/coder-zjh)翻译完成 | Vinsyuan7788准备校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_timestamps_watermarks.html)| [lviiii](https://github.com/lviiii)正在翻译 | Vinsyuan7788准备校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_timestamp_extractors.html)| [HuangZhenyang@GitHub](https://github.com/HuangZhenyang),[MarinaHuo@GitHub](https://github.com/MarinaHuo) 翻译完成 | 已校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/index.html)| [Xiangyun Guo@GitHub](https://github.com/gxynikita) | 待校对 |
