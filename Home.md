@@ -101,7 +101,7 @@
 |[Application Development：Libraries——Machine Learning——Pipelines]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Polynomial Features]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——ALS]()| 515816792 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Standard Scaler]()| [lsvih]() 正在翻译 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Standard Scaler]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——SVM using CoCoA]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Best Practices]()| forcoder@GitHub 翻译完成 | 待校对 |
 [Application Development：API Migration Guides]()| 526270285@qq.com | 待校对 |
