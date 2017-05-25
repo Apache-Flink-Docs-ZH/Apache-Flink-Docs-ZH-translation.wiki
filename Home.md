@@ -134,7 +134,7 @@
 |----------|----------| ----------
 [Debugging & Monitoring：Metrics]()| [xingzhixi](https://github.com/xingzhixi)正在翻译 | 待校对 |
 [Debugging & Monitoring：Logging]()|  [twentytwo11@GitHub](https://github.com/twentytwo11)，正在翻译  | 待校对 |
-[Debugging & Monitoring：Monitoring Checkpointing]()| 待认领 | 待校对 |
+[Debugging & Monitoring：Monitoring Checkpointing]()| [xingzhixi](https://github.com/xingzhixi)正在翻译 | 待校对 |
 [Debugging & Monitoring：Monitoring Back Pressure]()| [xingzhixi](https://github.com/xingzhixi)正在翻译  | 待校对 |
 [Debugging & Monitoring：Monitoring REST API]()| jlon(默)正在翻译 | 待校对 |
 [Debugging & Monitoring：Debugging and Tuning Checkpoints and Large State]()| 待认领 | 待校对 |
