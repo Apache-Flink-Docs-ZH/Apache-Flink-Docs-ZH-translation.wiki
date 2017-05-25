@@ -85,7 +85,7 @@
 |[Application Development：Libraries——Graphs: Gelly——Overview]()| [yuantops](https://github.com/yuantops)翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph API]()| [yuantops](https://github.com/yuantops)翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Iterative Graph Processing]()| [FlorianFan](https://github.com/fanzhidongyzby)翻译完成 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Library Methods]()| 待认领 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Library Methods]()| Vinsyuan7788 已认领 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()|  Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Generators]()| [FlorianFan](https://github.com/fanzhidongyzby)翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
