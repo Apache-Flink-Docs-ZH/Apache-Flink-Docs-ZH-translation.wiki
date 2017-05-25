@@ -40,7 +40,7 @@
 |[Application Development: Basic API Concepts (Overview)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/api_concepts.html)| Ja5son，正在翻译 | 待校对 |
 |[ Application Development: Basic API Concepts (Scala API Extensions)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_api_extensions.html)| gaving2016 翻译完成 | 待校对 |
 |[ Application Development: Basic API Concepts (Java 8)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/java8.html)| 墨简(leonxpray@gmail.com) 正在翻译 | 待校对 |
-|[Application Development Streaming (DataStream API)]()| 待认领 |  待校对 |
+|[Application Development Streaming (DataStream API)]()| fly0yme正在翻译 |  待校对 |
 |[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 正在翻译 | Vinsyuan7788 准备校对 |
 |[Application Development：Streaming (DataStream API)：Windows](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/windows.html)| 迟南 正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_time.html)| coder-zjh(https://github.com/coder-zjh)翻译完成 | Vinsyuan7788准备校对 |
@@ -49,7 +49,7 @@
 |[Application Development：Streaming (DataStream API)：Connectors-Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/index.html)| [Xiangyun Guo@GitHub](https://github.com/gxynikita) | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Fault Tolerance Guarantees](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/guarantees.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kafka]()| 397090770| 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Cassandra]()|  | 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Cassandra]()| fly0yme正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kinesis](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/kinesis.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 397090770 | kevin_pinf待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch 2.x]()| 397090770 | 待校对 |
@@ -122,7 +122,7 @@
 [Deployment & Operations：Checkpoints](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/checkpoints.html)| 袁昊程 正在翻译 | 待校对 |
 [Deployment & Operations：Savepoints]()| [klion26](https://github.com/klion26) 正在翻译 | 待校对 |
 [Deployment & Operations：SSL Setup]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
-[Deployment & Operations：Kerberos]()| 待认领 | 待校对 |
+[Deployment & Operations：Kerberos]()| fly0yme正在翻译 | 待校对 |
 [Deployment & Operations：State Backends]()| （https://github.com/lmalds), 翻译完成 | 待校对 |
 [Deployment & Operations：Upgrading Applications and Flink Versions]()| [Cheng Feng](https://github.com/chengat1314) 正在翻译 | 待校对 |
 [Deployment & Operations：Production Readiness Checklist]()| [Cheng Feng](https://github.com/chengat1314) 正在翻译 | 待校对 |
