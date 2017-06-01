@@ -48,7 +48,7 @@
 |[Application Development：Streaming (DataStream API)：Event Time——Pre-defined Timestamp Extractors / Watermark Emitters](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_timestamp_extractors.html)| [HuangZhenyang@GitHub](https://github.com/HuangZhenyang),[MarinaHuo@GitHub](https://github.com/MarinaHuo) 翻译完成 | 已校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/index.html)| [Xiangyun Guo@GitHub](https://github.com/gxynikita) | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Fault Tolerance Guarantees](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/guarantees.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Connectors-Kafka]()| 397090770| 待校对 |
+|[Application Development：Streaming (DataStream API)：Connectors-Kafka]()| 397090770| ArkHu待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Cassandra]()| fly0yme正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Kinesis](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/connectors/kinesis.html)| [bruceren8](https://github.com/bruceren8)正在翻译 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Connectors-Elasticsearch]()| 397090770 | kevin_pinf待校对 |
