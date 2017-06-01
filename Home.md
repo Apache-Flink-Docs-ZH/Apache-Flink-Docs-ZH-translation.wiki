@@ -137,7 +137,7 @@
 [Debugging & Monitoring：Monitoring Checkpointing]()| [xingzhixi](https://github.com/xingzhixi) 翻译完成 | 待校对 |
 [Debugging & Monitoring：Monitoring Back Pressure]()| [xingzhixi](https://github.com/xingzhixi) 翻译完成  | 待校对 |
 [Debugging & Monitoring：Monitoring REST API]()| jlon(默)正在翻译 | 待校对 |
-[Debugging & Monitoring：Debugging and Tuning Checkpoints and Large State]()| 待认领 | 待校对 |
+[Debugging & Monitoring：Debugging and Tuning Checkpoints and Large State]()| lilu8809正在翻译 | 待校对 |
 [Debugging & Monitoring：Debugging Windows & Event Time]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
 [Debugging & Monitoring：Debugging Classloading]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
 
