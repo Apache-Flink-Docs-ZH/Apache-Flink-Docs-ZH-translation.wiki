@@ -91,7 +91,7 @@
 |[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 完成翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Quickstart]()| Cluluxiu ，翻译完成 | 待校对 |
-|[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| [lsvih]() 完成 | 待校对 |
+|[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| [lsvih]() 完成 | [zengbin93](https://github.com/zengbin93)认领校对 |
 |[Application Development：Libraries——Machine Learning——Cross Validation]()| [lsvih]() 完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Distance Metrics]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——k-Nearest Neighbors Join]()| Vinsyuan7788 翻译完成 | 待校对 |
