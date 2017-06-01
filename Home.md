@@ -83,7 +83,7 @@
 |[Application Development：Libraries——Event Processing (CEP)]()| [forcoder](https://github.com/forcoder) | 待校对 |
 |[Application Development：Libraries——Storm Compatibility]()| [forcoder](https://github.com/forcoder) | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Overview]()| [yuantops](https://github.com/yuantops)翻译完成 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Graph API]()| [yuantops](https://github.com/yuantops)翻译完成 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Graph API]()| [yuantops](https://github.com/yuantops)翻译完成 | yu5358979@163.com 正在校对 |
 |[Application Development：Libraries——Graphs: Gelly——Iterative Graph Processing]()| [FlorianFan](https://github.com/fanzhidongyzby)翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Library Methods]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()|  Vinsyuan7788 翻译完成 | 待校对 |
