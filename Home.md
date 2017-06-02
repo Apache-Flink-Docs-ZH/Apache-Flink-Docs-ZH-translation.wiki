@@ -27,8 +27,8 @@
 |[Project Setup: Sample Project using the Java API](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/java_api_quickstart.html)| 397090770翻译完成 | 凌亚认领校对 |
 |[Project Setup: Sample Project using the Scala API](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/scala_api_quickstart.html)| yuting.hou@qq.com 开始翻译 | lesblueleaves 认领校对 |
 |[Project Setup: Linking with Flink](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/linking_with_flink.html)| [hwsdien@GitHub](https://github.com/hwsdien)，正在翻译 | 待校对 |
-|[Project Setup: IDE Setup](https://ci.apache.org/projects/flink/flink-docs-release-1.2/internals/ide_setup.html)| 861724927 | 待校对 |
-|[Project Setup: Scala REPL](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_shell.html)| 397090770 | 待校对 |
+|[Project Setup: IDE Setup](https://ci.apache.org/projects/flink/flink-docs-release-1.2/internals/ide_setup.html)| 861724927 | mainframe9@126.com 认领校对 |
+|[Project Setup: Scala REPL](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_shell.html)| 397090770 | mainframe9@126.com 认领校对 |
 |[Project Setup: Linking with modules not contained in the binary distribution](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/linking.html)| [ falcon_dt@yeah.net](https://github.com/stubird)翻译完成 | 待校对 |
 |[Project Setup: Running Flink on Windows](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/flink_on_windows.html)| lkgGithub翻译完成 | 待校对 |
 |[Project Setup: Building Flink from Source](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/building.html)| [iadmirezhe@GitHub](https://github.com/iadmirezhe)，正在翻译 | 待校对 |
