@@ -38,7 +38,7 @@
 |章节    | 翻译 | 校对
 |----------|----------| ----------
 |[Application Development: Basic API Concepts (Overview)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/api_concepts.html)| Ja5son，正在翻译 | 待校对 |
-|[ Application Development: Basic API Concepts (Scala API Extensions)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_api_extensions.html)| gaving2016 翻译完成 | 待校对 |
+|[ Application Development: Basic API Concepts (Scala API Extensions)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_api_extensions.html)| gaving2016 翻译完成 | changhaifeng认领校对 |
 |[ Application Development: Basic API Concepts (Java 8)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/java8.html)| 墨简(leonxpray@gmail.com) 正在翻译 | 待校对 |
 |[Application Development Streaming (DataStream API)]()| fly0yme正在翻译 |  wangyao准备校对 |
 |[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 [完成翻译](https://github.com/hejianchao/Apache-Flink-Docs-ZH-translation/blob/master/docs/dev/datastream_api.md)，已提交PR | Vinsyuan7788 准备校对 |
