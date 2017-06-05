@@ -15,7 +15,7 @@
 |[Concepts: Dataflow Programming Model](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/programming-model.html)| Wennn@GitHub，翻译完成 | [Neo2Hk](https://github.com/neo2hk)已校对 |
 |[Concepts: Distributed Runtime Environment](https://ci.apache.org/projects/flink/flink-docs-release-1.2/concepts/runtime.html)| fly0yme@GitHub 翻译完成 | [Neo2Hk](https://github.com/neo2hk)已校对 |
 |[Quickstart](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/setup_quickstart.html)| 清英，翻译完成 | 已校对 |
-|[Examples: Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/examples/index.html)| artJava@GitHub，正在翻译 | 待校对 |
+|[Examples: Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/examples/index.html)| artJava@GitHub，正在翻译 | [Neo2Hk](https://github.com/neo2hk)认领校对 |
 |[ Examples: Monitoring the Wikipedia Edit Stream](https://ci.apache.org/projects/flink/flink-docs-release-1.2/quickstart/run_example_quickstart.html)| AlixGuo@GitHub 翻译完成 | [@BUPTGuo](https://github.com/BUPTGuo)准备校对 |
 |[Examples: Batch Examples](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/batch/examples.html)| Astron
 翻译完成 | 已审核 |
