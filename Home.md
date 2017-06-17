@@ -41,7 +41,7 @@
 |[ Application Development: Basic API Concepts (Scala API Extensions)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/scala_api_extensions.html)| gaving2016 翻译完成 | changhaifeng认领校对 |
 |[ Application Development: Basic API Concepts (Java 8)](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/java8.html)| 墨简(leonxpray@gmail.com) 正在翻译 | 待校对 |
 |[Application Development Streaming (DataStream API)]()| fly0yme正在翻译 |  wangyao准备校对 |
-|[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 [完成翻译,PR已接收] | Vinsyuan7788 准备校对 |
+|[Application Development：Streaming (DataStream API)：Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/datastream_api.html)| 迟南 **完成翻译,PR已接收** | Vinsyuan7788 准备校对 |
 |[Application Development：Streaming (DataStream API)：Windows](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/windows.html)| 迟南 [完成翻译，已提交PR](https://github.com/Apache-Flink-Docs-ZH/Apache-Flink-Docs-ZH-translation/pull/87/commits/31b809bbea0904e8336e0c4bab845036c0f01219) | Vinsyuan7788 准备校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Overview](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_time.html)| coder-zjh(https://github.com/coder-zjh)翻译完成 | Vinsyuan7788准备校对 |
 |[Application Development：Streaming (DataStream API)：Event Time——Generating Timestamps / Watermarks](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/event_timestamps_watermarks.html)| [lviiii](https://github.com/lviiii)正在翻译 | Vinsyuan7788准备校对 |
