@@ -59,7 +59,7 @@
 |[Application Development：Streaming (DataStream API)：Connectors-Twitter]()| Stevenwu2017 翻译完成 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Process Function]()| [zjuwangg@GitHub]()翻译完成 | 待校对 |
 |[Application Development：Streaming (DataStream API)：Working with State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/state.html)| [lvxiaoye@GitHub](https://github.com/lvxiaoye)，翻译完成 | 待校对 |
-|[Application Development：Streaming (DataStream API)：Checkpointing](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/checkpointing.html)| 迟南 正在翻译 | 草根认领待校对 |
+|[Application Development：Streaming (DataStream API)：Checkpointing](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/checkpointing.html)| 迟南 [完成翻译，已提交PR](https://github.com/Apache-Flink-Docs-ZH/Apache-Flink-Docs-ZH-translation/pull/87/commits/98b9fcd26c2195652b0804a38b7a09b11f8234e5) | 草根认领待校对 |
 |[Application Development：Streaming (DataStream API)：Async I/O](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/asyncio.html)| 迟南 正在翻译 | 草根认领校对 |
 |[Application Development：Streaming (DataStream API)：Queryable State](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/stream/queryable_state.html)| [小景](https://github.com/jinglining) 翻译完成 | 已校对 |
 |[Application Development：Batch (DataSet API)——Overview]()|  Jay357089正在翻译 | 待校对 |
