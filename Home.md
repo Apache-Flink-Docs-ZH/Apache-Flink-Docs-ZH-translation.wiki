@@ -75,7 +75,7 @@
 |[Application Development：Data Types & Serialization——Overview]()| bangbanglovett@github 完成翻译 | 待校对 |
 |[Application Development：Data Types & Serialization——Custom Serializers]()| bangbanglovett@github 完成翻译 | 待校对 |
 |[Application Development：Managing Execution——Execution Configuration]()| Jiangmimin 正在翻译 | 待校对 |
-|[Application Development：Managing Execution——Program Packaging]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
+|[Application Development：Managing Execution——Program Packaging]()| 待认领 | 待校对 |
 |[Application Development：Managing Execution——Parallel Execution]()| siyu_828翻译完成 | 待校对 |
 |[Application Development：Managing Execution——Execution Plans]()| siyu_828翻译完成  | 待校对 |
 |[Application Development：Managing Execution——Restart Strategies]()| Vinsyuan7788 翻译完成| 待校对 |
@@ -88,7 +88,7 @@
 |[Application Development：Libraries——Graphs: Gelly——Library Methods]()| Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Algorithms]()|  Vinsyuan7788 翻译完成 | 待校对 |
 |[Application Development：Libraries——Graphs: Gelly——Graph Generators]()| [FlorianFan](https://github.com/fanzhidongyzby)翻译完成 | 待校对 |
-|[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
+|[Application Development：Libraries——Graphs: Gelly——Bipartite Graph]()| 待认领 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Overview]()| wayblink@github 完成翻译 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Quickstart]()| Cluluxiu ，翻译完成 | 待校对 |
 |[Application Development：Libraries——Machine Learning——Multiple Linear Regression]()| [lsvih]() 完成 | [zengbin93](https://github.com/zengbin93)认领校对 |
@@ -116,12 +116,12 @@
 [Deployment & Operations：Clusters & Deployment-YARN]()| [chlyzzo](https://github.com/chlyzzo)翻译完成 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-Mesos]()| hszhsz正在翻译 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-AWS]()| 云端漫步者 已提交PR | 待校对 |
-[Deployment & Operations：Clusters & Deployment-Google Compute Engine]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
+[Deployment & Operations：Clusters & Deployment-Google Compute Engine]()| 待认领 | 待校对 |
 [Deployment & Operations：Clusters & Deployment-MapR]()| [Cheng Feng](https://github.com/chengat1314) 翻译完成| 待校对 |
 [Deployment & Operations：High Availability (HA)]()| [Cheng Feng](https://github.com/chengat1314) 翻译完成 | 待校对 |
 [Deployment & Operations：Checkpoints](https://ci.apache.org/projects/flink/flink-docs-release-1.2/setup/checkpoints.html)| 袁昊程 正在翻译 | 待校对 |
 [Deployment & Operations：Savepoints]()| [klion26](https://github.com/klion26) 正在翻译 | 待校对 |
-[Deployment & Operations：SSL Setup]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
+[Deployment & Operations：SSL Setup]()| 待认领 | 待校对 |
 [Deployment & Operations：Kerberos]()| fly0yme正在翻译 | 待校对 |
 [Deployment & Operations：State Backends]()| （https://github.com/lmalds), 翻译完成 | 待校对 |
 [Deployment & Operations：Upgrading Applications and Flink Versions]()| [Cheng Feng](https://github.com/chengat1314) 正在翻译 | 待校对 |
@@ -138,8 +138,8 @@
 [Debugging & Monitoring：Monitoring Back Pressure]()| [xingzhixi](https://github.com/xingzhixi) 翻译完成  | 待校对 |
 [Debugging & Monitoring：Monitoring REST API]()| jlon(默)正在翻译 | 待校对 |
 [Debugging & Monitoring：Debugging and Tuning Checkpoints and Large State]()| lilu8809正在翻译 | 待校对 |
-[Debugging & Monitoring：Debugging Windows & Event Time]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
-[Debugging & Monitoring：Debugging Classloading]()| coder-zjh(coder_zjh@163.com)正在翻译 | 待校对 |
+[Debugging & Monitoring：Debugging Windows & Event Time]()| 待认领 | 待校对 |
+[Debugging & Monitoring：Debugging Classloading]()| 待认领 | 待校对 |
 
 
 （五）Internals
