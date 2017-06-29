@@ -124,7 +124,7 @@
 [Deployment & Operations：SSL Setup]()| 待认领 | 待校对 |
 [Deployment & Operations：Kerberos]()| fly0yme正在翻译 | 待校对 |
 [Deployment & Operations：State Backends]()| （https://github.com/lmalds), 翻译完成 | 待校对 |
-[Deployment & Operations：Upgrading Applications and Flink Versions]()| [Cheng Feng](https://github.com/chengat1314) 待认领 | 待校对 |
+[Deployment & Operations：Upgrading Applications and Flink Versions]()| 待认领 | 待校对 |
 [Deployment & Operations：Production Readiness Checklist]()| [Cheng Feng](https://github.com/chengat1314) 翻译完成 | 待校对 |
 
 
