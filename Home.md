@@ -75,7 +75,7 @@
 |[Application Development：Data Types & Serialization——Overview]()| bangbanglovett@github 完成翻译 | 待校对 |
 |[Application Development：Data Types & Serialization——Custom Serializers]()| bangbanglovett@github 完成翻译 | 待校对 |
 |[Application Development：Managing Execution——Execution Configuration]()| Jiangmimin 正在翻译 | 待校对 |
-|[Application Development：Managing Execution——Program Packaging](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/packaging.html)| [lvxiaoye@GitHub](https://github.com/lvxiaoye) | 待校对 |
+|[Application Development：Managing Execution——Program Packaging](https://ci.apache.org/projects/flink/flink-docs-release-1.2/dev/packaging.html)| [lvxiaoye@GitHub](https://github.com/lvxiaoye) 正在翻译| 待校对 |
 |[Application Development：Managing Execution——Parallel Execution]()| siyu_828翻译完成 | 待校对 |
 |[Application Development：Managing Execution——Execution Plans]()| siyu_828翻译完成  | 待校对 |
 |[Application Development：Managing Execution——Restart Strategies]()| Vinsyuan7788 翻译完成| 待校对 |
