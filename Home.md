@@ -70,7 +70,7 @@
 |[Application Development：Batch (DataSet API)——Python API]()| hjjxd，翻译完成 | 清英，已校对 |
 |[Application Development：Batch (DataSet API)——Connectors]()| 擦蝌蚪 正在翻译 | 待校对 |
 |[Application Development：Batch (DataSet API)——Hadoop Compatibility]()| wayblink@github 完成翻译 | 待校对 |
-|[Application Development：Batch (DataSet API)——Local Execution]()| MarcoLi666@GitHub 正在翻译 | 待校对 |
+|[Application Development：Batch (DataSet API)——Local Execution]()| MarcoLi666@GitHub 翻译完成 | 待校对 |
 |[Application Development：Batch (DataSet API)——Cluster Execution]()| 云端漫步者 已提交PR | wangyao准备校对 |
 |[Application Development：Data Types & Serialization——Overview]()| bangbanglovett@github 完成翻译 | 待校对 |
 |[Application Development：Data Types & Serialization——Custom Serializers]()| bangbanglovett@github 完成翻译 | 待校对 |
